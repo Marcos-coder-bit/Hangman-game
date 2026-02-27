@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Hangman Pro</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎮 Hangman Pro</h1>
+
+        <div class="score-board">
+            <p>Pontuação: <span id="score">0</span></p>
+            <p>Tentativas: <span id="attempts"></span></p>
+        </div>
+
+        <div id="word"></div>
+
+        <input type="text" id="letter" maxlength="1">
+        <button onclick="play()">Tentar</button>
+
+        <p>Letras erradas: <span id="wrong"></span></p>
+        <p id="message"></p>
+
+        <button onclick="restart()">Novo Jogo</button>
+    </div>
+
+    <script src="js/words.js"></script>
+    <script src="js/ranking.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
